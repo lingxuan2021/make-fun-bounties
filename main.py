@@ -1,7 +1,7 @@
-def solve(n: int) -> int:
-    """Return the sum of squares of every even number from 1 to n inclusive."""
-    if n < 2:
-        return 0
-    m = n // 2
-    # sum_{k=1..m} (2k)^2 = 4 * m(m+1)(2m+1)/6, exact integer arithmetic
-    return 4 * m * (m + 1) * (2 * m + 1) // 6
+#!/usr/bin/env python3
+import pathlib
+TEXT = 'I am at 3%: I have one text left in me, and I am spending it on dramatic silence.'
+out = pathlib.Path("/output/entry.txt")
+if not out.parent.is_dir():
+    out = pathlib.Path(__file__).with_name("entry.txt")
+out.write_text(TEXT + "\n", encoding="utf-8")
