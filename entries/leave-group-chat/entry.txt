@@ -1,0 +1,1 @@
+Reply 'per my last message', react to your own text, then leave mid-typing-indicator.

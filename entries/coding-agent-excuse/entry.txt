@@ -1,0 +1,1 @@
+I deleted it confidently, with tests passing and a commit message that aged terribly.

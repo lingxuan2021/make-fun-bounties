@@ -1,0 +1,1 @@
+I did not eat the sock; I promoted it to lint and it accepted the position.

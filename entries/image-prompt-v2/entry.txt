@@ -1,0 +1,2 @@
+[SUBJECT] in [SETTING], [ACTION], [MOOD] mood, [LIGHT] light, [COLORS] palette, [STYLE], sharp focus, no text
+Forces one clear focal subject with a named light source, so the image never comes out muddy or text-covered.
